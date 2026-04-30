@@ -1,0 +1,9 @@
+{
+  "name": "subline-bridge",
+  "version": "1.0.0",
+  "description": "Lightweight subscription proxy tool running on Vercel",
+  "private": true,
+  "dependencies": {
+    "@vercel/analytics": "^1.4.1"
+  }
+}
