@@ -497,6 +497,10 @@ function renderHome() {
                 </div>
             </div>
         </div>
+        <script>
+            window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+        </script>
+        <script defer src="/_vercel/insights/script.js"></script>
     </body>
     </html>`;
 }
@@ -594,6 +598,10 @@ function renderDashboard(targetUrl, status, content, currentUA, host) {
                 <div class="code-body">${content.replace(/</g, '&lt;')}</div>
             </div>
         </div>
+        <script>
+            window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+        </script>
+        <script defer src="/_vercel/insights/script.js"></script>
     </body>
     </html>`;
 }

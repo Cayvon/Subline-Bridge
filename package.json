@@ -1,0 +1,21 @@
+{
+  "name": "subline-bridge",
+  "version": "1.0.0",
+  "description": "A lightweight subscription proxy tool running on Vercel",
+  "main": "api/index.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'No build step required for serverless functions'",
+    "lint": "echo 'No linting configured yet'"
+  },
+  "keywords": [
+    "vercel",
+    "proxy",
+    "subscription"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@vercel/analytics": "^1.4.1"
+  }
+}
