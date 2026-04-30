@@ -313,7 +313,7 @@ const commonStyle = `
         align-items: flex-start;
         gap: 4px;
         min-width: 0;
-        flex: 1; /* 占据剩余空间 */
+        flex: 1; /* ���据剩余空间 */
     }
 
     .title-row {
@@ -497,6 +497,7 @@ function renderHome() {
                 </div>
             </div>
         </div>
+        <script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
     </body>
     </html>`;
 }
@@ -594,6 +595,7 @@ function renderDashboard(targetUrl, status, content, currentUA, host) {
                 <div class="code-body">${content.replace(/</g, '&lt;')}</div>
             </div>
         </div>
+        <script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
     </body>
     </html>`;
 }
