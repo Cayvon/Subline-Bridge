@@ -388,6 +388,10 @@ function renderHome() {
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Subline-Bridge</title>
+        <script>
+          window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
+        </script>
+        <script defer src="/_vercel/speed-insights/script.js"></script>
         ${commonStyle}
         <script>
             function generateLink() {
@@ -521,6 +525,10 @@ function renderDashboard(targetUrl, status, content, currentUA, host) {
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Preview</title>
+        <script>
+          window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
+        </script>
+        <script defer src="/_vercel/speed-insights/script.js"></script>
         ${commonStyle}
         <script>
             function copyLink() {

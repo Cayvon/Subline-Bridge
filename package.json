@@ -1,0 +1,15 @@
+{
+  "name": "subline-bridge",
+  "version": "1.0.0",
+  "description": "A lightweight subscription proxy tool running on Vercel",
+  "main": "api/index.js",
+  "scripts": {
+    "test": "echo \"No tests specified\""
+  },
+  "keywords": ["vercel", "proxy", "subscription"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.15"
+  }
+}
